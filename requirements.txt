@@ -1,0 +1,13 @@
+# PDF and Word file processing
+pdfplumber==0.9.0
+python-docx==0.8.11
+
+# Data processing and NLP
+pandas==2.0.3
+nltk==3.8.1
+
+# Interactive dashboard
+dash==2.13.0
+dash-bootstrap-components==1.4.1
+jupyter-dash==0.4.2
+plotly==5.18.0
